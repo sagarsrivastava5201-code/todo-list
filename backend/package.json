@@ -4,10 +4,15 @@
   "description": "Full Stack To-Do App",
   "main": "index.js",
   "type": "module",
+  
+    "engines": {
+  "node": "20.x"
+},
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon index.js"
   },
+
   "keywords": [
     "MERN",
     "Project"
