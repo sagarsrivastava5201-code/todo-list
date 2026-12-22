@@ -10,6 +10,7 @@ function Login() {
 
   const handleRegister = async (e) => {
     e.preventDefault();
+    console.log("SIGNUP BUTTON CLICKED");
     try {
       const { data } = await axios.post(
         "http://localhost:4001/user/login",
